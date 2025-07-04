@@ -54,7 +54,7 @@ pynacl = {version = "^1.5.0", optional = true}
 websockets = {version = "^13.1.0", optional = true}
 boto3 = {version = "1.34.34", optional = true}
 redisvl = {version = "^0.4.1", optional = true, markers = "python_version >= '3.9' and python_version < '3.14'"}
-mcp = {version = "1.5.0", optional = true, python = ">=3.10"}
+mcp = {version = "1.10.0", optional = true, python = ">=3.10"}
 litellm-proxy-extras = {version = "0.1.7", optional = true}
 
 [tool.poetry.extras]
@@ -96,7 +96,7 @@ litellm = 'litellm:run_server'
 
 [tool.poetry.group.dev.dependencies]
 flake8 = "^6.1.0"
-black = "^23.12.0"
+black = ">=23.12,<25.0"
 mypy = "^1.0"
 pytest = "^7.4.3"
 pytest-mock = "^3.12.0"
